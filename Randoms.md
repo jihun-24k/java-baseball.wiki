@@ -81,7 +81,7 @@ List<Integer>를 매개변수로 받아 `validateNumbers`로 리스트가 유효
 ## 정리
 최대한 if문을 사용하지 않고 각각의 유효성을 나눠 메서드로 정리한 부분을 배울 수 있었다..! 정말 극한의 메서드 쪼개기였다.  
 이렇게 나누고 에러 메시지에 어떤 내용인지 담아서 예외를 발생시켜줘 나중에 처리하기 더 편할 듯 싶었다.  
-suffle은 기존 Collections에 있던 메서드와 다른 점이 타입을 List로 제한하는 느낌인데 왜 따로 구현이 됐는지 잘 모르겠는 점이다.
+shuffle은 기존 Collections에 있던 메서드와 다른 점이 타입을 List로 제한하는 느낌인데 왜 따로 구현이 됐는지 잘 모르겠는 점이다.
 
 ## 참고
 - [camp.nextstep.edu.missionutils.Randoms](https://github.com/woowacourse-projects/mission-utils/blob/main/src/main/java/camp/nextstep/edu/missionutils/Randoms.java)

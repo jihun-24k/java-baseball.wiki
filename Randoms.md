@@ -84,5 +84,5 @@ List<Integer>를 매개변수로 받아 `validateNumbers`로 리스트가 유효
 suffle은 기존 Collections에 있던 메서드와 다른 점이 타입을 List로 제한하는 느낌인데 왜 따로 구현이 됐는지 잘 모르겠는 점이다.
 
 ## 참고
-[camp.nextstep.edu.missionutils.Randoms](https://github.com/woowacourse-projects/mission-utils/blob/main/src/main/java/camp/nextstep/edu/missionutils/Randoms.java)
-[Random 대신 ThreadLocalRandom을 써야 하는 이유](https://velog.io/@sojukang/Random-%EB%8C%80%EC%8B%A0-ThreadLocalRandom%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+- [camp.nextstep.edu.missionutils.Randoms](https://github.com/woowacourse-projects/mission-utils/blob/main/src/main/java/camp/nextstep/edu/missionutils/Randoms.java)
+- [Random 대신 ThreadLocalRandom을 써야 하는 이유](https://velog.io/@sojukang/Random-%EB%8C%80%EC%8B%A0-ThreadLocalRandom%EC%9D%84-%EC%8D%A8%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
